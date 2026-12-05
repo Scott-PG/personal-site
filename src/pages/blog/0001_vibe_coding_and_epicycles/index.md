@@ -21,16 +21,17 @@ I also think LLM tool usage for coding **can** be ethical, assuming clean energy
 
 There are different attitudes about fair-use with code than with most crafted things, partially because Software Engineers have been historically well compensated. For an author, a widely pirated book can be the difference between a comfortable life as an author and waiting tables to earn a living while still writing on the side. On the flip side, most of the software I've written is for companies in the insurance industry. If someone were to use and extend it, I'm pretty ok with that, assuming I continue to have a reasonable standard of living.
 
-I am not going to pretend that I've fully wrestled with all of this as there is so much to sift through. I'm good friends with both "Never-use-AI" and "Always-use-AI" developers. I've seen how AI "slop" has devastated artists. As a former theatrical lighting tech who's thought a lot about lighting design, three dimensional space, and aesthetics, AI art grates on me for many reasons, including
+I have yet to fully wrestle with all of this as there is so much to sift through. I'm good friends with both "Never-use-AI" and "Always-use-AI" developers. I've seen how AI "slop" has devastated artists. As a former theatrical lighting tech who's thought a lot about lighting design, three dimensional space, and aesthetics, AI art grates on me for many reasons, including
 
 - Idealized and stereotypical beauty standards
 - The uncanny valley with lifeless eyes and emotion that doesn't feel right
 - Impossible geometries
-- An incomplete understanding of how lighting works.
+- An incomplete understanding of how lighting works
+- The filling of all negative space with more stuff
 
-I'm also fully aware it could devastate Software Engineers in much the same way and create, instead of a Golden Age, a kind of Golden Pyrite Age instead. But I also live in a society brimming with contradictions and am trying to do the best I can within it. This means I may not measure up to your yardstick of what's the right thing to do here is. It may also mean I'm over-concerned by someone else's litmus.
+I'm also fully aware it could devastate Software Engineers in much the same way and create, instead of a Golden Age, a kind of Golden Pyrite Age instead. But I also live in a society brimming with contradictions and am trying to do the best I can within it. This means I may not measure up to your yardstick. It may also mean I'm over-concerned by someone else's litmus.
 
-![Facetious comic of a medieval peasant getting owned by internet debater for complaining about society](./_images/mister-gotcha.jpg)
+![Facetious comic of a medieval peasant getting owned by an internet debater for complaining about society](./_images/mister-gotcha.jpg)
 
 Anyway, this isn't about the morality of these tools, which, again, I absolutely do think we should weigh. This is about how these tools fail or succeed in a software engineering context. And to do that I want to take a slight detour and talk about the history of astronomy and cosmology.
 
@@ -48,13 +49,13 @@ This brings me to epicycles, summarized to the best of my ability and greatly sa
 
 > _Essentially, all models are wrong, but some are useful._ \- George Box
 
-While the formalizing of the Scientific Method wouldn't happen for centuries, we as a species have long documented our natural world. We could see these celestial bodies we didn't fully understand that the Greeks called planets or "wanderers." Where the background field of stars (or at that time, Firmament) seemed to move with relative uniformity, planets did not and moved within it.
+While the formalizing of the Scientific Method wouldn't happen for centuries, we as a species have long documented our natural world. We could see these celestial bodies that the Greeks called planets or "wanderers." Where the background field of stars (or at that time, Firmament) seemed to move with relative uniformity, planets did not and moved within it.
 
 So, the basic model based on these observations was something like:
 
-1. The Earth was at the center
-2. The Sun, Moon, and Planets moved around the Earth, independently from one another but in regular **cycles**
-3. The Stars in the background moved as a mostly fixed globe, far beyond the planets
+1. The Earth was at the center.
+2. The Sun, Moon, and Planets moved around the Earth, independently from one another but in regular **cycles**.
+3. The Stars in the background moved as a mostly fixed globe, far beyond the planets.
 4. There were things such as Comets and Supernovas that occasionally complicated this but they were rare enough to not throw out this core model.
 
 As we started to measure the courses of the planets with more precision, it became abundantly clear, even in the Greek and Roman Empires, that fixed orbits around Earth could not fully explain the movements and timings of the planets, assuming that planets moved at a fixed speed. So astronomers started adding cycles on cycles, or epicycles. The idea was "this celestial body doesn't just orbit us; it orbits a point that orbits us." And without an understanding of gravity, that wasn't out of the realm of possibility.
@@ -63,7 +64,7 @@ At a certain point, astronomers realized the fundamental assumption that Earth w
 
 > N.B. This skips past a lot.
 
-By this point, some models had epicycles on epicycles on epicycles. Moving to a Heliocentric model of the Solar System and a Newtonian understanding of gravity did something incredibly powerful. The orbits of planets could now be more correctly described as elliptical, with the Sun being the largest gravitational point..
+By this point, some models had epicycles on epicycles on epicycles. Moving to a Heliocentric model of the Solar System and a Newtonian understanding of gravity did something incredibly powerful. The orbits of planets could now be more correctly described as elliptical, with the Sun being the largest gravitational point.
 
 Epicycles vanished. The regularity of planets was well understood. The Newtonian and Heliocentric model was much more correct, predictable, and elegant.
 
@@ -89,19 +90,17 @@ The best engineers I know understand the structure of what they're building. The
 
 For a long time, this was roughly how you created Senior Engineers:
 
-You teach people to care and think and model before or while they build. A more-senior engineer could read a more-junior engineer's code and see how they thought. They could see if that junior engineer understood the underlying model that the code was following or approximating. And since code generation was largely limited by typing speed and experience, it was easier to understand changes.
+You teach people to care, think, and model before or while they build. A more-senior engineer could read a more-junior engineer's code and see how they thought. They could see if that junior engineer understood the underlying model that the code was following or approximating. And since code generation was largely limited by typing speed and experience, it was easier to understand changes.
 
-Sometimes those junior engineers introduced complications or technical debt. Sometimes it was justified: "Our model simply has never dealt with this before and currently can't handle it." Sometimes it wasn't: "Actually, it does, and you can find an example of it over here. But, I can see how that wasn't obvious."
-
-And to be clear, not all technical debt is bad. Sometimes, we intentionally take on technical debt because we need to test a hypothesis. Sometimes, the CFO says "if we don't ship this product, we're in trouble." My point is, technical debt can be a reasonable decision so long as it is an intentional decision.
+Sometimes those junior engineers introduced complications. Sometimes it was justified: "Our model simply has never dealt with this before and currently can't handle it." Sometimes it wasn't: "Actually, it does, and you can find an example of it over here. But, I can see how that wasn't obvious."
 
 Additionally, sometimes we shift the model. A good engineer knows when to follow the existing model, when to modify the existing model, and when to migrate to a newer model.
 
 ## Stirring the Tanks
 
-LLMs are not intelligent or rational in the way humans are intelligent or rational. This is not to say that LLMs are inherently useless. Plenty of software tooling is not "intelligent," but it is useful.
+LLMs are not intelligent or rational in the way humans are intelligent or rational. This is not to say that LLMs are inherently useless. A screwdriver is not "intelligent," but it is useful.
 
-LLMs pattern-match over large datasets and pick the most likely and cohesive match. When they write code, they are bound by inertia, the current patterns in the codebase and their training corpus, and LLM guardrails and prompts. They write the code that works, typically in an additive way. Frequently this means they add complication or technical debt. And if you have a reasonable underlying model, that can be ok.
+LLMs pattern-match over large datasets and pick the most likely and cohesive match. When they write code, they are bound by inertia, the current patterns in the codebase, their training corpus, LLM guardrails, and prompts. They write the code that works, typically in an additive way. Frequently this means they add complication or technical debt. And if you have a reasonable underlying model, that can be ok.
 
 But there's two common and fundamental assumptions that I see surface time and time again when trying to understand LLM code:
 
@@ -120,7 +119,7 @@ I have personally found that when you care about how code is structured, it's ea
 
 We, as engineers, frequently disagree about what the model should be. Which is good! Disagreement, even passionate disagreement, is not a failing. Especially when it's between a more junior and more senior engineer. It's a great learning opportunity for both. Fresh sets of eyes see new possibilities, older sets of eyes see previous failure modes.
 
-What makes a model good is that it's possible to understand how it works and why it exists, which is a conscious and fully explained decision.
+What makes a model good is that it's possible to understand how it works and why it exists, which is a conscious and fully explained decision. As opposed to "I'm telling you to do it this way for reasons I cannot articulate."
 
 LLMs can approximate an understanding of a model, if you guide it to a spec or you prompt it "well enough." But even then, epicycle-like cruft is cumulative. Once one epicycle exists, the next one becomes easier to add. Once ten epicycles exist, the existence of epicycles is the pattern.
 
@@ -130,7 +129,7 @@ In the hands of engineers who do not care beyond "Claude, fix this data flow," L
 
 At that point the code's functionality ruptures spectacularly and no amount of additive code can make it correct. The rate at which you can ship changes goes from "look at this five thousand line PR I generated in a morning" to "why do we have five thousand lines here that don't serve us and how can we clean this up?"
 
-## The Lunar Excursion Model as Lifeboat
+## The Lunar Excursion Module as Lifeboat
 
 At this point, we, as an industry, are in the section of Apollo 13 where we've piled into the Lunar Lander in an attempt to make it home alive. We're frustratingly surrounded by tools that have worked twice before during Apollo 11 and Apollo 12, but they're not fully adequate for this new failure mode.
 
@@ -142,7 +141,7 @@ As LLMs make it easy to increase our output, these qualities make an engineer mo
 
 - The ability to understand a problem without immediately jumping to the implementation
 - The ability to write a spec, divide work into sections, and structure work into reviewable and understandable chunks
-- The ability to write and reason about code, even if an LLM is writing the code.
+- The ability to write and reason about code, even if an LLM is writing the code
 
 These cultural best practices particularly grow in value:
 
@@ -150,8 +149,8 @@ These cultural best practices particularly grow in value:
 - Design documents with healthy debate and engagement
 - Product briefs that clearly state the goals of the product
 - Read access to those documents, or even better, commenting enabled for everyone that touches this system
-- Pairing and mentorship as a company cultural decision, even for Senior and up.
-- Teaching systems design, not just hiring for it.
+- Pairing and mentorship as a company cultural decision, even for Senior and up
+- Teaching systems design, not just hiring for it
 
 These LLM practices can help make a workplace more intentional in its AI usage
 
@@ -162,7 +161,7 @@ These LLM practices can help make a workplace more intentional in its AI usage
 
 Additionally important are automated systems that leverage CI/CD and automated testing.
 
-Our front-end pipeline does not publish the front-ends unless:
+For instance, our front-end pipeline does not publish the front-ends unless:
 
 - Dependencies are deduped
 - Build is successful
@@ -182,17 +181,17 @@ But one person on a team that cares cannot compensate for a team that does not. 
 
 ## Atmospheric re-entry
 
-The core business problem with all of these guardrails is they aren't instantly profitable and the promise of LLMs is you can give engineers these tools and they **absolutely will become more productive today, today, today** (and if they don't they're using it wrong). And, to be clear, that's not entirely false. Some engineers, given AI tooling, move more quickly. But, to me, the hype has overshadowed the benefits.
+The core business problem with all of these guardrails is they aren't instantly profitable and the promise of LLMs is you can give engineers these tools and they **absolutely will become more productive today, today, today** (and if they don't they're using it wrong).
 
-I've seen engineers, who when given these tools, become slop cannons.
+Some engineers, given AI tooling, move more quickly. But, to me, the hype has overshadowed the benefits. Others become slop cannons.
 
-Ironically, the closest thing to a killer use-case for LLM tooling that I've seen is gaining an understanding of an existing codebase, especially ones that have accumulated cruft. I frequently use Claude Code to figure out the chain from point A to point Z. LLMs are really good at pattern matching and can look in a lot of places at once. I may not be able to reason about all of it, but I can at least audit it. From that audit, I can design what I think the system should be and see what the compensating epicycles are.
+Ironically, the closest thing to a killer use-case for LLM tooling that I've seen is gaining an understanding of an existing codebase, especially ones that have accumulated cruft. I frequently use Claude Code to figure out the chain from point A to point Z. LLMs are really good at pattern matching and can look in a lot of places at once. I may not be able to reason about all of the slop at once, but I can at least audit it. From that audit, I can design what I think the system should be and see what the compensating epicycles are.
 
 I'm not entirely unconvinced that this isn't a slot-machine-like dopamine-inducing flow. It feels good to correct and iterate. The LLM being a little bit dumb is kind of a feature, at least as far as my ego is concerned. I also think this is part of what makes LLMs particularly appealing to folks in positions of power. When your job is telling people what to do and correcting and clarifying, LLMs offer an easy extension of those behaviors.
 
 ## Splashdown
 
-I want to reiterate that I'm just one person. This resonated with me and maybe it will resonate with you. If it doesn't, I hope you can articulate to yourself why it doesn't without asking ChatGPT. I hope you can explain and refine my model, or present compelling data to the contrary, or create your own model. I hope you can reason and not just repeat.
+I want to reiterate that I'm just one person. This resonated with me and maybe it will resonate with you. If it doesn't, I hope you can articulate to yourself why it doesn't (without asking ChatGPT). I hope you can explain and refine my model, or present compelling data to the contrary, or create your own model. I hope you can reason and not just repeat.
 
 I truly believe that the biggest differentiator in productively using any tool or technology is trying our hardest to reason about them, no matter how complex.
 
