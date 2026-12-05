@@ -6,7 +6,7 @@
   font-family: Roboto, sans-serif;
 }
 
-.app.light {
+html {
   --body-background: #fdfdfd;
   --main-text-color: #020301;
   --accent-color: #f6f6f6;
@@ -19,7 +19,7 @@
   --lilac: #ae81ff;
 }
 
-.app.dark {
+html.dark {
   --body-background: #2c292d;
   --main-text-color: #fdf9f3;
   --accent-color: #212121;
@@ -34,8 +34,8 @@
 
 .app {
   transition:
-    color 0.15s ease-in-out,
-    background-color 0.3s ease-in-out;
+    color 0.2s linear,
+    background-color 0.2s linear;
   background-color: var(--body-background);
   color: var(--main-text-color);
 }

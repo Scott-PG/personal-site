@@ -17,7 +17,7 @@ const { pageTitle } = Astro.props;
     <meta name="generator" content={Astro.generator} />
     <title>{pageTitle}</title>
   </head>
-  <body class="app dark">
+  <body class="app">
     <Header />
     {pageTitle && <h1 class="page-title">{pageTitle}</h1>}
     <slot />
