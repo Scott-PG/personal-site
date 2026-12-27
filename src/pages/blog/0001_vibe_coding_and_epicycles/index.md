@@ -4,6 +4,7 @@ title: "Vibe Coding and Epicycles"
 date: 2027/01/01
 description: "How LLM-based development crashes after launch"
 author: "Scott Griffith"
+index: 0001
 tags: ["AI", "LLM", "Engineering Culture"]
 ---
 
