@@ -19,7 +19,7 @@ const { pageTitle } = Astro.props;
   </head>
   <body class="app">
     <Header />
-    {pageTitle && <h1 class="page-title">{pageTitle}</h1>}
+    {pageTitle && <h3 class="page-title green">{pageTitle}</h3>}
     <slot />
     <Footer />
   </body>

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/MarkdownPostLayout/index.astro
 title: "Vibe Coding and Epicycles"
-date: 2026/09/01
+date: 2027/01/01
 description: "How LLM-based development crashes after launch"
 author: "Scott Griffith"
 tags: ["AI", "LLM", "Engineering Culture"]
@@ -11,15 +11,17 @@ tags: ["AI", "LLM", "Engineering Culture"]
 
 This is an essay about the most common failure mode of AI/LLM tooling in software engineering that I'm currently seeing. But, I find that it's useful to state clearly where I'm coming from.
 
-I've been working in Software continuously since 2020. I use LLMs most days a week in a professional capacity and pretty much not at all outside work. If it matters to you, I did not use LLMs in writing this; just pure millennial student essay skills.
+I've been working in Software continuously since 2020. I use LLMs most days a week in a professional capacity and pretty much not at all outside of work. If it matters to you, I did not use LLMs in writing this; just pure millennial student essay skills.
 
 This is the point at which I will either lose you and am labeled as a "vibe-coder wannabe" or you'll take me seriously as an "actual engineer who gets it." Maybe something else. AI/LLM discourse is red-hot for a variety of reasons. And I don't think either category will fully claim me after this, but hey, having an opinion is a surefire way to be at least partially if not completely wrong.
 
-I get both sides of this, truly I do. I understand that these tools are not neutral. That there are ethical concerns with stealing from authors, actors, artists, and filmmakers only to then displace those folks. For all of the talk about Universal Basic Income among folks in Silicon Valley, I certainly have not seen a concerted effort to make that happen that passes the test of "are you actually trying or just offloading this problem on someone else?"
+I get both sides of this, truly I do. I understand that these tools are not neutral. That there are ethical concerns with stealing from authors, actors, artists, and filmmakers only to then displace those folks. For all of the talk about Universal Basic Income among folks in Silicon Valley, I certainly have not seen a concerted effort that passes the sniff test of "are you actually trying or just offloading this problem on someone else?"
 
 I also think LLM tool usage for coding **can** be ethical, assuming clean energy usage, being trained on open-source code, and with fairly compensated labelers. None of these are givens, but they are actually possible for coding tools compared with tools that produce art. Software, somewhat uniquely, has a huge training set that engineers freely put on the internet and allowed people to use and remix.
 
-There are different attitudes about fair-use with code than with most crafted things, partially because Software Engineers have been historically well compensated. For an author, a widely pirated book can be the difference between a comfortable life as an author and waiting tables to earn a living while still writing on the side. On the flip side, most of the software I've written is for companies in the insurance industry. If someone were to use and extend it, I'm pretty ok with that, assuming I continue to have a reasonable standard of living.
+There are different attitudes about fair-use with code than with most crafted things, partially because Software Engineers have been historically well compensated. For an author, a widely pirated book can be the difference between a comfortable life as an author and waiting tables to earn a living while still writing on the side. On the flip side, most of the software I've written is for companies in the insurance industry. If someone were to use, extend, or delete my code when it no longer served them, I'm pretty ok with that, assuming I continue to have a reasonable standard of living.
+
+Additionally, code is generally a means to an end, whereas art is the end in and of itself. Code itself is rarely precious and is frequently ephemeral. Art typically involves a lot of work and revision and then is generally considered done. A show opens, and while there may be tweaks, it's the show. An author completes a book and the reviewers pounce. A painter or sculptor opens an exhibition. Software (and other business artifacts like spreadsheets, accounts, folders of documents) serve a business outcome. I think this gap on the importance of the artifact is something business folks don't always get about art, but also why artists have a harder time with "legitimate business uses" of AI.
 
 I have yet to fully wrestle with all of this as there is so much to sift through. I'm good friends with both "Never-use-AI" and "Always-use-AI" developers. I've seen how AI "slop" has devastated artists. As a former theatrical lighting tech who's thought a lot about lighting design, three dimensional space, and aesthetics, AI art grates on me for many reasons, including
 
