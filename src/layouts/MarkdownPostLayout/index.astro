@@ -4,23 +4,22 @@ import "./markdown-post-layout.css";
 
 import type { MarkdownLayoutProps } from "astro";
 import type { CustomFrontmatter } from "./types";
+import { formatDate } from "../../utils/formatDate";
 
 type Props = MarkdownLayoutProps<CustomFrontmatter>;
 
-const { frontmatter } = Astro.props;
+const {
+  frontmatter: { author, date, description, title },
+} = Astro.props;
 
-const formattedDate = new Date(frontmatter.date).toLocaleDateString("en-US", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-});
+const formattedDate = formatDate(date);
 ---
 
-<BaseLayout pageTitle={frontmatter.title}>
+<BaseLayout pageTitle={title}>
   <div class="frontmatter">
-    <p><em>{frontmatter.description}</em></p>
+    <p><em>{description}</em></p>
     <p>{formattedDate}</p>
-    <p>Written by: {frontmatter.author}</p>
+    <p>Written by: {author}</p>
   </div>
   <div class="blog">
     <slot />
