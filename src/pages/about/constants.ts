@@ -1,6 +1,3 @@
----
-import Layout from "../layouts/BaseLayout.astro";
-
 type SkillGroup = {
   title: string;
   skillList: string[];
@@ -17,6 +14,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       "REST",
       "GraphQL",
       "gRPC",
+      "Common Expression Language",
     ],
   },
   {
@@ -37,6 +35,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
   {
     title: "Backend",
     skillList: [
+      "GORM",
+      "OAS",
       "Node.js",
       "MongoDB",
       "Express.js",
@@ -50,12 +50,16 @@ export const SKILL_GROUPS: SkillGroup[] = [
     skillList: [
       "Git",
       "Github",
-      "Jest/RTL",
+      "Vite",
+      "Vitest",
+      "Jest",
+      "RTL",
       "Webpack",
       "Buildkite",
-      "Fastly",
+      "AWS",
       "Datadog",
       "Google Cloud Provider",
+      "Fastly",
     ],
   },
   {
@@ -81,17 +85,3 @@ export const SKILL_GROUPS: SkillGroup[] = [
     ],
   },
 ];
----
-
-<Layout pageTitle="About me">
-  <dl>
-    {
-      SKILL_GROUPS.map(({ title, skillList }) => (
-        <div>
-          <dt>{title}</dt>
-          <dd>{skillList.join(", ")}</dd>
-        </div>
-      ))
-    }
-  </dl>
-</Layout>

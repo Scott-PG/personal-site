@@ -1,0 +1,19 @@
+---
+import Layout from "../../layouts/BaseLayout.astro";
+import "./about.css";
+import { SKILL_GROUPS } from "./constants";
+---
+
+<Layout pageTitle="About me">
+  <h4>Skills</h4>
+  <dl class="skills-layout">
+    {
+      SKILL_GROUPS.map(({ title, skillList }) => (
+        <div>
+          <dt>{title}</dt>
+          <dd>{skillList.join(", ")}</dd>
+        </div>
+      ))
+    }
+  </dl>
+</Layout>
